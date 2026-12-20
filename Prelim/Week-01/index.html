@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Student Academic Dashboard</h1>
+            <p>Your academic journey at a glance</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#schedule">Class Schedule</a>
+            <a href="#announcements">Announcements</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="student-info">
+            <h2>Student Information</h2>
+            <div class="info-grid">
+                <div><strong>Student Name:</strong> Jellyza Catubay</div>
+                <div><strong>Course:</strong> BS Information Technology</div>
+                <div><strong>Year Level:</strong> 1st Year</div>
+                <div><strong>Section:</strong> BSIT 1-B</div>
+                <div><strong>Academic Year:</strong> 2026-2027</div>
+                <div><strong>Semester:</strong> Second Semester</div>
+            </div>
+        </section>
+
+        <section id="dashboard">
+            <h2>Academic Overview</h2>
+
+            <div class="card-container">
+                <div class="summary-card blue">
+                    <h3>Total Enrolled Subjects</h3>
+                    <p>6</p>
+                </div>
+
+                <div class="summary-card green">
+                    <h3>Total Academic Units</h3>
+                    <p>27</p>
+                </div>
+
+                <div class="summary-card orange">
+                    <h3>Pending Activities</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="summary-card purple">
+                    <h3>Completed Activities</h3>
+                    <p>10</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="subjects">
+            <h2>Enrolled Subjects</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>COMPUTER PROGRAMMING II</th>
+                            <th>JETRO S. ALMODAL</th>
+                            <th>9</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>CHRISTIAN BELIEFS</td>
+                            <td>Mr. John Smith</td>
+                            <td>3</td>
+                        </tr>
+
+                        <tr>
+                            <td>THE CONTEMPORARY WORLD</td>
+                            <td>Ms. Anna Reyes</td>
+                            <td>7</td>
+                        </tr>
+
+                        <tr>
+                            <td>PATHFIT 2</td>
+                            <td>Mr. Mark Santos</td>
+                            <td>6</td>
+                        </tr>
+
+                        <tr>
+                            <td>READING IN PHILIPPINE HISTORY</td>
+                            <td>Mrs. Maria Cruz</td>
+                            <td>4</td>
+                        </tr>
+
+                        <tr>
+                            <td>HUMAN COMPUTER INTERACTION</td>
+                            <td>Ms. Sarah Garcia</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="schedule">
+            <h2>Weekly Class Schedule</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Monday</th>
+                            <th>HUMAN COMPUTER INTERACTION</th>
+                            <th>11:00 AM - 12:00 AM</th>
+                            <th>Room 506</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>COMPUTER PROGRAMMING II</td>
+                            <td>8:00 AM - 10:00 AM</td>
+                            <td>Computer Lab 1</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>CHRISTIAN BELIEFS</td>
+                            <td>9:00 AM - 11:00 AM</td>
+                            <td>Room 202</td>
+                        </tr>
+
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>THE CONTEMPORARY WORLD</td>
+                            <td>1:00 PM - 3:00 PM</td>
+                            <td>Computer Lab 2</td>
+                        </tr>
+
+                        <tr>
+                            <td>Thursday</td>
+                            <td>PATHFIT 2</td>
+                            <td>8:00 AM - 10:00 AM</td>
+                            <td>Room 105</td>
+                        </tr>
+
+                        <tr>
+                            <td>Friday</td>
+                            <td>READING IN PHILIPPINE HISTORY</td>
+                            <td>10:00 AM - 12:00 PM</td>
+                            <td>Room 301</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="announcements">
+            <h2>Announcements</h2>
+
+            <div class="announcement-list">
+                <div class="announcement">
+                    <h3>Upcoming Prelim Examination</h3>
+                    <p>Prepare for the upcoming preliminary examination. Review all lessons and bring your examination materials.</p>
+                    <span>December 10, 2026</span>
+                </div>
+
+                <div class="announcement">
+                    <h3>Laboratory Activity Submission</h3>
+                    <p>All students are reminded to submit their Programming II laboratory activities before the deadline.</p>
+                    <span>December 12, 2026</span>
+                </div>
+
+                <div class="announcement">
+                    <h3>Class Schedule Update</h3>
+                    <p>Please check your updated weekly class schedule and take note of any changes in classroom assignments.</p>
+                    <span>December 15, 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="tasks">
+            <h2>Academic Task Reminders</h2>
+
+            <div class="task-list">
+                <div class="task">
+                    <span>PROGRAMMING II Activity</span>
+                    <span class="status pending">Pending</span>
+                </div>
+
+                <div class="task">
+                    <span>READING IN PHILIPPINE HISTORY Assignment</span>
+                    <span class="status completed">Completed</span>
+                </div>
+
+                <div class="task">
+                    <span>THE CONTEMPORARY WORLD Assignment</span>
+                    <span class="status pending">Pending</span>
+                </div>
+
+                <div class="task">
+                    <span>PATHFIT 2 Exercise</span>
+                    <span class="status completed">Completed</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Programming II</h3>
+        <p>Academic Year 2026-2027</p>
+        <p>Developed by: Jellyza Catubay</p>
+        <p>&copy; 2026 Student Academic Dashboard. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
